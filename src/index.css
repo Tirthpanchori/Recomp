@@ -1,0 +1,43 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+
+@layer base {
+  :root {
+    /* Light mode */
+    --bg-base: #F8F8F6;
+    --bg-surface: #FFFFFF;
+    --bg-subtle: #F0F0EC;
+    --border: #E5E4DF;
+    --text-primary: #141412;
+    --text-secondary: #5C5B57;
+    --text-tertiary: #9C9B96;
+    --accent: #1D9E75;
+    --accent-light: #E1F5EE;
+    --accent-dark: #0F6E56;
+    --warning: #E8900A;
+    --danger: #D94040;
+    --success: #1D9E75;
+  }
+
+  html.dark {
+    /* Dark mode */
+    --bg-base: #141414;
+    --bg-surface: #1E1E1C;
+    --bg-subtle: #252522;
+    --border: #2E2E2B;
+    --text-primary: #F0F0EC;
+    --text-secondary: #A0A09A;
+    --text-tertiary: #606060;
+    --accent: #1D9E75;
+    --accent-light: #0D3D2E;
+    --accent-dark: #25C490;
+    --warning: #E8900A;
+    --danger: #D94040;
+    --success: #1D9E75;
+  }
+
+  body {
+    @apply bg-bg-base text-text-primary antialiased font-sans;
+  }
+}
