@@ -3,6 +3,7 @@ import { useProfile } from './hooks/useProfile'
 import Login from './pages/Login'
 import Home from './pages/Home'
 import Onboarding from './pages/Onboarding'
+import LogFood from './pages/LogFood'
 import LoadingSpinner from './components/shared/LoadingSpinner'
 
 // Auth Guard wrapper
@@ -55,6 +56,14 @@ export default function App() {
           element={
             <RequireAuth>
               <Home />
+            </RequireAuth>
+          } 
+        />
+        <Route 
+          path="/log" 
+          element={
+            <RequireAuth>
+              <LogFood />
             </RequireAuth>
           } 
         />
